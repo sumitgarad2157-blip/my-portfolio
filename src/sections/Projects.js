@@ -9,8 +9,7 @@ function Projects() {
       <div className="project-card">
         <h3>Cold Pressed Oils Website</h3>
         <p>
-          Developed a full-stack eCommerce website using HTML, CSS, JavaScript, PHP, and MySQL with features like product display, cart management, and user authentication.
-        </p>
+          Developed a full-stack eCommerce website using HTML, CSS, JavaScript, PHP, and MySQL with features like product display, display products details and contact via whatsapp and calling for the further inquires</p>
       </div>
 
       {/* Project 2 */}
